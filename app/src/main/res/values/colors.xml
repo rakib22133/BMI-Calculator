@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="baby_pink">#FCE4EC</color>
+    <color name="title_pink">#D81B60</color>
+    <color name="subtitle_grey">#757575</color>
+    <color name="icon_purple_bg">#BA68C8</color>
+    <color name="icon_pink_bg">#F06292</color>
+    <color name="icon_green_bg">#81C784</color>
+    <color name="btn_gradient_start">#F06292</color>
+    <color name="btn_gradient_end">#BA68C8</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="input_line">#E0E0E0</color>
+    <color name="result_text">#D81B60</color>
+    <color name="bg_top_start">#FCE4EC</color>
+    <color name="bg_bottom_end">#FFFFFF</color>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="result_graph">Result Graph</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="height">Height</string>
+    <string name="height_ft">ft</string>
+    <string name="height_in">in</string>
+    <string name="calculate">Calculate</string>
+    <string name="please_enter_values">Please enter values</string>
+    <string name="invalid_input">Invalid input</string>
+    <string name="bmi_result">BMI: %.2f</string>
+</resources>
